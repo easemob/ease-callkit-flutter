@@ -176,4 +176,7 @@ $RECYCLE.BIN/
 .vscode/
 pubspec_overrides.yaml
 pubspec_overrides.yaml.bk
-**/ios/**/swiftpm/
+**/ios/**/swiftpm/**
+# Flutter always opens Runner.xcworkspace, so its SPM lockfile is authoritative;
+# keep it tracked and re-addable while ignoring other generated swiftpm contents.
+!**/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved
